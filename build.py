@@ -158,9 +158,10 @@ LINUX_MINT_22     = "docker.io/linuxmintd/mint22-amd64"
 LINUX_MINT_21     = "docker.io/linuxmintd/mint21-amd64"
 LINUX_MINT_LATEST = LINUX_MINT_22
 
+FEDORA_45         = "registry.fedoraproject.org/fedora:45"
 FEDORA_44         = "registry.fedoraproject.org/fedora:44"
 FEDORA_43         = "registry.fedoraproject.org/fedora:43"
-FEDORA_LATEST     = FEDORA_44
+FEDORA_LATEST     = FEDORA_45
 
 OPENSUSE_IMAGE    = "registry.opensuse.org/opensuse/tumbleweed:latest"
 ARCHLINUX_IMAGE   = "docker.io/library/archlinux:latest"
@@ -174,6 +175,7 @@ builds = [
     ProjectBuild("ubuntu-jammy",    "debian.sh",     UBUNTU_JAMMY,    "nbfc-linux", "*.deb"),
     ProjectBuild("linux-mint-22",   "debian.sh",     LINUX_MINT_22,   "nbfc-linux", "*.deb"),
     ProjectBuild("linux-mint-21",   "debian.sh",     LINUX_MINT_21,   "nbfc-linux", "*.deb"),
+    ProjectBuild("fedora-45",       "fedora.sh",     FEDORA_45,       "nbfc-linux", "*.rpm"),
     ProjectBuild("fedora-44",       "fedora.sh",     FEDORA_44,       "nbfc-linux", "*.rpm"),
     ProjectBuild("fedora-43",       "fedora.sh",     FEDORA_43,       "nbfc-linux", "*.rpm"),
     ProjectBuild("opensuse",        "opensuse.sh",   OPENSUSE_IMAGE,  "nbfc-linux", "*.rpm"),
