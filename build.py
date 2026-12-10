@@ -189,6 +189,7 @@ builds = [
     ProjectBuild("ubuntu-jammy",    "debian.sh",     UBUNTU_JAMMY,    "nbfc-xfce4-tray", "*.deb"),
     ProjectBuild("linux-mint-22",   "debian.sh",     LINUX_MINT_22,   "nbfc-xfce4-tray", "*.deb"),
     ProjectBuild("linux-mint-21",   "debian.sh",     LINUX_MINT_21,   "nbfc-xfce4-tray", "*.deb"),
+    ProjectBuild("fedora-45",       "fedora.sh",     FEDORA_45,       "nbfc-xfce4-tray", "*.rpm"),
     ProjectBuild("fedora-44",       "fedora.sh",     FEDORA_44,       "nbfc-xfce4-tray", "*.rpm"),
     ProjectBuild("fedora-43",       "fedora.sh",     FEDORA_43,       "nbfc-xfce4-tray", "*.rpm"),
     ProjectBuild("opensuse",        "opensuse.sh",   OPENSUSE_IMAGE,  "nbfc-xfce4-tray", "*.rpm"),
