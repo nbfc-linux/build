@@ -12,6 +12,10 @@ grep -i suse /etc/os-release || {
   exit 1
 }
 
+zypper -n --gpg-auto-import-keys refresh
+
+zypper -n --gpg-auto-import-keys dup
+
 zypper -n --gpg-auto-import-keys install --no-recommends \
   git \
   gcc \
@@ -19,7 +23,7 @@ zypper -n --gpg-auto-import-keys install --no-recommends \
   gtk3-devel \
   xfce4-panel-devel \
   ruby \
-  rpmbuild
+  rpm-build
 
 export PATH="$HOME/.local/share/gem/ruby/4.0.0/bin/:$PATH"
 

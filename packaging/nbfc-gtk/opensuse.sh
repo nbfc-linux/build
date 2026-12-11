@@ -17,7 +17,7 @@ zypper -n --gpg-auto-import-keys install --no-recommends \
   make \
   python3 \
   ruby \
-  rpmbuild
+  rpm-build
 
 export PATH="$HOME/.local/share/gem/ruby/4.0.0/bin/:$PATH"
 
